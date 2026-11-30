@@ -1,275 +1,58 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909">
 <title>Forever, Papuuma ❤️</title>
-
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400&display=swap');
-
-* {box-sizing:border-box;margin:0;padding:0}
-
-body {
- background:#090909;
- color:#f1dfbd;
- font-family:Montserrat,sans-serif;
- text-align:center;
-}
-
-.hero {
- min-height:100vh;
- display:flex;
- flex-direction:column;
- justify-content:center;
- align-items:center;
- padding:25px;
- background:radial-gradient(circle,#352515,#090909 75%);
-}
-
-.gold {color:#d8b477}
-
-h1,h2 {
- font-family:'Cormorant Garamond',serif;
- font-weight:400;
-}
-
-h1 {font-size:65px;line-height:1.05}
-h2 {font-size:43px;margin:20px 0}
-
-.small {
- color:#c7a36b;
- letter-spacing:5px;
- font-size:10px;
- margin-bottom:25px;
-}
-
-p {
- color:#c9bdad;
- font-size:13px;
- line-height:2;
- max-width:450px;
- margin:15px auto;
-}
-
-button {
- background:linear-gradient(120deg,#b58a4c,#f1d9a6);
- color:#17100a;
- border:0;
- padding:15px 27px;
- margin-top:25px;
- letter-spacing:2px;
- font-size:11px;
-}
-
-.heart {
- font-size:35px;
- color:#d6b477;
- margin:25px;
- animation:pulse 2s infinite;
-}
-
-@keyframes pulse {
- 50% {transform:scale(1.2)}
-}
-
-section {
- padding:75px 20px;
- border-top:1px solid #493824;
-}
-
-.gallery {
- display:grid;
- grid-template-columns:1fr 1fr;
- gap:12px;
- max-width:600px;
- margin:35px auto;
-}
-
-.photo {
- border:1px solid #9a7546;
- padding:5px;
- background:#18120c;
- overflow:hidden;
-}
-
-.photo img {
- width:100%;
- height:220px;
- object-fit:cover;
- display:block;
-}
-
-.photo:first-child {
- grid-column:span 2;
-}
-
-.photo:first-child img {
- height:340px;
-}
-
-.reasons {
- max-width:420px;
- margin:30px auto;
-}
-
-.reason {
- border:1px solid #493824;
- padding:18px;
- margin:12px;
- font-family:'Cormorant Garamond',serif;
- font-size:22px;
-}
-
-.letter {
- display:none;
- background:#17120d;
- border:1px solid #a17b49;
- max-width:450px;
- margin:25px auto;
- padding:25px;
-}
-
-.letter.show {display:block}
-
-footer {
- padding:45px 15px;
- color:#c7a36b;
- font-family:'Cormorant Garamond',serif;
- font-size:23px;
-}
-
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap');
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#090909;color:#f1dfbd;text-align:center;font-family:Montserrat,sans-serif}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:28px 22px;background:radial-gradient(circle at 50% 40%,#352515,#090909 75%)}
+.small{color:#c7a36b;letter-spacing:4px;font-size:10px;margin-bottom:20px;text-transform:uppercase}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:500}h1{font-size:clamp(56px,13vw,82px);line-height:.98;margin:0}h2{font-size:clamp(34px,8vw,48px);margin:12px 0}.gold{color:#d8b477}
+p{color:#c9bdad;font-size:14px;line-height:1.9;max-width:470px;margin:16px auto}
+.heart{font-size:36px;color:#d8b477;margin:20px;animation:pulse 2s infinite}@keyframes pulse{50%{transform:scale(1.18)}}
+button{font:inherit;cursor:pointer}.btn{background:linear-gradient(120deg,#b58a4c,#f1d9a6);color:#17100a;border:0;border-radius:3px;padding:15px 24px;margin-top:18px;letter-spacing:1px;font-size:11px;font-weight:600}.secondary{background:transparent;border:1px solid #876b45;color:#f1dfbd;padding:14px 18px;border-radius:3px;font-size:11px;letter-spacing:1px}.secondary:disabled{opacity:.35;cursor:not-allowed}
+#memories{padding:65px 15px 80px;border-top:1px solid #493824;min-height:100svh;background:linear-gradient(#100d09,#090909)}.memory-wrap{width:min(560px,100%);margin:auto}
+.progress{display:flex;justify-content:center;gap:7px;margin:22px 0}.dot{width:7px;height:7px;border-radius:50%;background:#514334}.dot.active{background:#d8b477;box-shadow:0 0 10px #d8b47788}
+.frame{border:1px solid #9a7546;background:#18120c;padding:7px;box-shadow:0 18px 60px #0009}.frame img{display:block;width:100%;height:min(62vh,540px);min-height:260px;object-fit:contain;background:#050505}
+.caption{min-height:155px;padding:22px 8px 8px;animation:fade .4s ease}.counter{color:#c7a36b;letter-spacing:3px;font-size:10px}.caption h2{font-size:clamp(30px,7vw,42px);margin:12px 0 4px}.caption p{margin:8px auto;min-height:54px}
+.controls{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:10px}.final-note{display:none;border:1px solid #9a7546;background:#17120d;padding:25px;margin:28px auto 0;max-width:470px;animation:fade .5s ease}.final-note.show{display:block}
+footer{padding:35px 15px 45px;color:#c7a36b;font-family:'Cormorant Garamond',serif;font-size:22px}@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 </style>
 </head>
-
 <body>
-
-<div class="hero">
- <div class="small">A LITTLE WORLD MADE FOR YOU</div>
- <div class="heart">♡</div>
-
+<header class="hero">
+ <div class="small">A little world made just for you</div><div class="heart">♡</div>
  <h1>Forever,<br><span class="gold">Papuuma.</span></h1>
-
- <p>
- Some people make life beautiful.<br>
- You make mine unforgettable.
- </p>
-
- <button onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">
- ENTER MY LITTLE WORLD →
- </button>
-</div>
-
-<section id="story">
- <div class="small">A NOTE FROM RK</div>
-
- <h2>Dear <span class="gold">Papuuma</span></h2>
-
- <p>
- If I could create a little world,
- I would fill it with your smiles,
- your laughter and every beautiful
- moment we share.
- </p>
-
- <div class="heart">♡</div>
-
- <p>
- This little website is my way of
- reminding you how special you are.
- </p>
-</section>
-
-<section>
- <div class="small">THE LITTLE THINGS</div>
-
- <h2>Why you're <span class="gold">special</span></h2>
-
- <div class="reasons">
-  <div class="reason">♡ Your beautiful smile</div>
-  <div class="reason">♡ Your lovely personality</div>
-  <div class="reason">♡ The happiness you bring</div>
-  <div class="reason">♡ Our unforgettable memories</div>
-  <div class="reason">♡ Simply being YOU</div>
- </div>
-</section>
-
-<section>
- <div class="small">OUR LITTLE WORLD</div>
-
- <h2>Beautiful <span class="gold">Memories</span></h2>
-
- <p>
- Every photograph holds a little piece
- of our story. I wish to keep every
- beautiful moment forever.
- </p>
-
- <div class="gallery">
-
-  <div class="photo">
-   <img src="Snapchat-1559345497.jpg" alt="Our memory 1">
-  </div>
-
-  <div class="photo">
-   <img src="Snapchat-244124353.jpg" alt="Our memory 2">
-  </div>
-
-  <div class="photo">
-   <img src="Snapchat-412145590.jpg" alt="Our memory 3">
-  </div>
-
-  <div class="photo">
-   <img src="Snapchat-418504797.jpg" alt="Our memory 4">
-  </div>
-
-  <div class="photo">
-   <img src="Snapchat-62544074.jpg" alt="Our memory 5">
-  </div>
-
-  <div class="photo">
-   <img src="Snapchat-932624856.jpg" alt="Our memory 6">
-  </div>
-
- </div>
-</section>
-
-<section>
- <div class="small">A LITTLE SURPRISE</div>
-
- <h2>From my <span class="gold">heart</span></h2>
-
- <p>
- There is something I want you to read.
- Take your time, beautiful.
- </p>
-
- <button onclick="document.getElementById('letter').classList.toggle('show')">
- OPEN YOUR LETTER ♡
- </button>
-
- <div class="letter" id="letter">
-  <h2>My Papuuma,</h2>
-
-  <p>
-   I don't need a special occasion to tell you
-   how important you are to me.
-
-   Thank you for being you.
-   I hope this little surprise makes you smile.
-
-   Your happiness means a lot to me.
-  </p>
-
-  <h2 class="gold">Forever yours, RK ♡</h2>
- </div>
-</section>
-
-<footer>
- Made with love, just for you.
- <br><span class="gold">RK ♡ Papuuma</span>
-</footer>
-
-</body>
-</html>
+ <p>Six little memories. Six messages from my heart. Open each one, take your time, and let our story unfold one page at a time.</p>
+ <button class="btn" onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">START OUR STORY ♡</button>
+</header>
+<main><section id="memories"><div class="memory-wrap">
+ <div class="small">Our story • One memory at a time</div><h2>Just for <span class="gold">you</span></h2>
+ <p>Read the message, then tap Next to reveal the next photo and a new little note.</p>
+ <div class="progress" id="progress"></div>
+ <div class="frame"><img id="memoryPhoto" src="Snapchat-1559345497.jpg" alt="Our memory, photo 1"></div>
+ <div class="caption" id="caption" aria-live="polite"><div class="counter" id="counter">MEMORY 01 OF 06</div><h2 id="messageTitle">A story begins ❤️</h2><p id="messageText">Papuuma, every beautiful story begins somewhere. I'm glad our paths crossed and gave me memories worth keeping close.</p></div>
+ <div class="controls"><button class="secondary" id="prevBtn" onclick="changeMemory(-1)" disabled>← PREVIOUS</button><button class="btn" id="nextBtn" onclick="changeMemory(1)">NEXT MEMORY →</button></div>
+ <div class="final-note" id="finalNote"><div class="small">A note from RK</div><h2>My Papuuma, <span class="gold">♡</span></h2><p>I made this little journey so you could open each memory slowly, one by one. These photos are only moments captured in time, but the feelings and memories behind them mean so much to me.</p><p>Thank you for being part of my story. I hope this surprise brings a smile to your face. Here's to treating each other with love, patience, honesty and care.</p><h2 class="gold">With love, RK</h2><button class="secondary" onclick="restartStory()">WATCH AGAIN ↻</button></div>
+</div></section></main>
+<footer>Made with love, just for you.<br><span class="gold">RK ♡ Papuuma</span></footer>
+<script>
+const memories=[
+{photo:"Snapchat-1559345497.jpg",title:"A story begins ❤️",text:"Papuuma, every beautiful story begins somewhere. I'm glad our paths crossed and gave me memories worth keeping close."},
+{photo:"Snapchat-244124353.jpg",title:"You make moments special 💗",text:"It's often the little things that stay in our hearts. A simple moment can become a favourite memory when it is shared with someone special."},
+{photo:"Snapchat-412145590.jpg",title:"A smile worth remembering ✨",text:"I hope you never forget how special your smile is. It can turn an ordinary day into something beautiful."},
+{photo:"Snapchat-418504797.jpg",title:"Our little memories 🌷",text:"One photo can hold a thousand feelings. I hope when you look at these, you remember the good moments and smile."},
+{photo:"Snapchat-62544074.jpg",title:"More pages to write 💌",text:"Our story is made of moments big and small. There are still so many new memories waiting for us, one day at a time."},
+{photo:"Snapchat-932624856.jpg",title:"A little place in my heart ❤️",text:"No fancy words can replace genuine care. I just want you to know that you matter to me, Papuuma."}
+];
+let current=0;
+const photo=document.getElementById('memoryPhoto'),title=document.getElementById('messageTitle'),message=document.getElementById('messageText'),counter=document.getElementById('counter'),prev=document.getElementById('prevBtn'),next=document.getElementById('nextBtn'),caption=document.getElementById('caption'),finalNote=document.getElementById('finalNote');
+function renderMemory(){const item=memories[current];caption.style.animation='none';void caption.offsetWidth;caption.style.animation='fade .4s ease';photo.src=item.photo;photo.alt='Our memory, photo '+(current+1);title.textContent=item.title;message.textContent=item.text;counter.textContent='MEMORY '+String(current+1).padStart(2,'0')+' OF '+String(memories.length).padStart(2,'0');prev.disabled=current===0;next.disabled=false;next.textContent=current===memories.length-1?'FINISH OUR STORY ♥':'NEXT MEMORY →';document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('active',i===current));finalNote.classList.remove('show')}
+function changeMemory(direction){if(direction===1&&current===memories.length-1){finalNote.classList.add('show');finalNote.scrollIntoView({behavior:'smooth',block:'center'});next.textContent='STORY COMPLETE ♥';next.disabled=true;return}current=Math.max(0,Math.min(memories.length-1,current+direction));renderMemory()}
+function restartStory(){current=0;renderMemory();document.getElementById('memories').scrollIntoView({behavior:'smooth'})}
+memories.forEach((_,i)=>{const d=document.createElement('span');d.className='dot'+(i===0?' active':'');d.setAttribute('aria-hidden','true');document.getElementById('progress').appendChild(d)});
+</script>
+</body></html>
