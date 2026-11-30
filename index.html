@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forever, Papuuma ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090909;
+  color: #f5e8ce;
+  font-family: 'Montserrat', sans-serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.gold { color: #d6b477; }
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 22px;
+  background:
+    radial-gradient(ellipse at center, #302113 0%, #100d0b 45%, #090909 80%);
+}
+
+.small {
+  letter-spacing: 5px;
+  font-size: 10px;
+  color: #c7a66e;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(48px, 12vw, 75px);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.subtitle {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #c7bba8;
+  margin-top: 22px;
+  line-height: 2;
+}
+
+button {
+  background: linear-gradient(120deg, #b58a4c, #f1d9a6);
+  color: #17100a;
+  border: none;
+  padding: 15px 30px;
+  margin-top: 35px;
+  border-radius: 2px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.heart {
+  color: #cba46c;
+  font-size: 35px;
+  margin: 25px;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  50% { transform: scale(1.2); }
+}
+
+section {
+  padding: 90px 23px;
+  border-top: 1px solid #332719;
+}
+
+h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 43px;
+  font-weight: 400;
+  margin: 18px 0;
+}
+
+p {
+  color: #c9bdad;
+  font-size: 13px;
+  line-height: 2;
+  max-width: 500px;
+  margin: 15px auto;
+}
+
+.memory {
+  border: 1px solid #806541;
+  padding: 35px 15px;
+  margin: 20px auto;
+  max-width: 400px;
+  background: linear-gradient(140deg, #21180f, #100e0b);
+}
+
+.memory span {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 25px;
+  color: #e0c18d;
+}
+
+.reasons {
+  display: grid;
+  gap: 14px;
+  max-width: 400px;
+  margin: 30px auto;
+}
+
+.reason {
+  padding: 19px;
+  border: 1px solid #493824;
+  color: #e4d2b6;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+}
+
+.letter {
+  display: none;
+  border: 1px solid #a17b49;
+  padding: 25px;
+  max-width: 450px;
+  margin: 25px auto;
+  background: #17120d;
+}
+
+.letter.show {
+  display: block;
+  animation: appear 1.2s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+footer {
+  padding: 45px 15px;
+  color: #b99a6b;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 23px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <div class="small">A LITTLE WORLD MADE FOR YOU</div>
+
+  <div class="heart">♡</div>
+
+  <h1>Forever,<br><span class="gold">Papuuma.</span></h1>
+
+  <div class="subtitle">
+    Some people make life beautiful.<br>
+    You make mine unforgettable.
+  </div>
+
+  <button onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">
+    ENTER MY LITTLE WORLD →
+  </button>
+</div>
+
+<section id="story">
+  <div class="small">A NOTE FROM RK</div>
+  <h2>Dear <span class="gold">Papuuma</span></h2>
+
+  <p>
+    If I could create a little world,
+    I would fill it with your smiles,
+    your laughter and all the beautiful
+    little moments that remind me of you.
+  </p>
+
+  <div class="heart">♡</div>
+
+  <p>
+    This website isn't just a collection
+    of words. It's a little reminder that
+    someone thinks the world of you.
+  </p>
+</section>
+
+<section>
+  <div class="small">THE LITTLE THINGS</div>
+  <h2>Why you're <span class="gold">special</span></h2>
+
+  <div class="reasons">
+    <div class="reason">♡ Your beautiful smile</div>
+    <div class="reason">♡ The way you make me happy</div>
+    <div class="reason">♡ Your one-of-a-kind personality</div>
+    <div class="reason">♡ Every little moment with you</div>
+    <div class="reason">♡ Simply being YOU</div>
+  </div>
+</section>
+
+<section>
+  <div class="small">OUR LITTLE MEMORIES</div>
+  <h2>Moments to <span class="gold">remember</span></h2>
+
+  <p>
+    Every picture has a story.
+    Soon, this space will hold some
+    of our favourite memories together.
+  </p>
+
+  <div class="memory">
+    <span>Our story deserves a gallery ♡</span>
+    <p>Beautiful memories coming soon...</p>
+  </div>
+</section>
+
+<section>
+  <div class="small">A LITTLE SURPRISE</div>
+  <h2>Something from <span class="gold">my heart</span></h2>
+
+  <p>
+    There's something I want you to read.
+    Take your time.
+  </p>
+
+  <button onclick="document.getElementById('letter').classList.toggle('show')">
+    OPEN YOUR LETTER ♡
+  </button>
+
+  <div class="letter" id="letter">
+    <h2>My Papuuma,</h2>
+    <p>
+      I don't need a special occasion to tell you
+      how important you are to me.
+
+      Thank you for being you.
+      I hope this little surprise makes you smile,
+      because your happiness means a lot to me.
+
+      With love,
+    </p>
+    <h2 class="gold">Forever yours, RK ♡</h2>
+  </div>
+</section>
+
+<footer>
+  Made with love, just for you.<br>
+  <span class="gold">RK ♡ Papuuma</span>
+</footer>
+
+</body>
+             </html>
+             
